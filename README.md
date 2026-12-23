@@ -1,4 +1,4 @@
-# DoveRunner License Proxy Sample - JAVA (v3.0)
+# DoveRunner License Proxy Sample - JAVA (v4.0)
 
 
 ## Getting started

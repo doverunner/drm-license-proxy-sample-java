@@ -5,12 +5,12 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.2.3</version>
+        <version>4.2.1</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.doverunner</groupId>
     <artifactId>proxy-sample-java</artifactId>
-    <version>3.0.0</version>
+    <version>4.0.0</version>
     <name>drm-token-proxy-sample-java</name>
     <description>DoveRunner Token Proxy Sample project for Spring Boot</description>
 
@@ -41,12 +41,17 @@
         <dependency>
             <groupId>com.google.guava</groupId>
             <artifactId>guava</artifactId>
-            <version>33.0.0-jre</version>
+            <version>33.7.2-jre</version>
         </dependency>
         <dependency>
             <groupId>org.bouncycastle</groupId>
             <artifactId>bcprov-jdk18on</artifactId>
-            <version>1.77</version>
+            <version>1.85</version>
+        </dependency>
+        <!-- Required at runtime by doverunner-token-sample-java (Jackson 2); Spring Boot 4 ships Jackson 3 -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
         </dependency>
         <dependency>
             <groupId>com.doverunner</groupId>
